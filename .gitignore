@@ -1,0 +1,14 @@
+# Compiled Java files
+*.class
+
+# Build output folders
+out/
+build/
+target/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
